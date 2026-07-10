@@ -1,3 +1,6 @@
 theme: jekyll-theme-minimal
 title: MuniEA-Gov - Integração e Interoperabilidade
 description: Artigo escrito pelo Prof. Silmar Vasconcelos
+domain: muniea-gov.github.io       # if you want to force HTTPS, specify the domain without the http at the start, e.g. example.com
+url: https://muniea-gov.github.io  # the base hostname and protocol for your site, e.g. http://example.com
+baseurl: /MuniEAGov/      # place folder name if the site is served in a subfolder
