@@ -58,7 +58,7 @@ h1,h2,h3,h4{font-family:var(--display);margin:0;line-height:1.15;letter-spacing:
 section{position:relative;}
 .section-pad{padding:96px 0;}
 @media(max-width:720px){.section-pad{padding:64px 0;}}
-
+ 
 /* blueprint grid texture */
 .blueprint{
   background-image:
@@ -66,7 +66,7 @@ section{position:relative;}
     linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
   background-size:40px 40px;
 }
-
+ 
 /* ---------- NAV ---------- */
 header.site-nav{
   position:sticky;top:0;z-index:50;
@@ -94,7 +94,7 @@ nav.links a:hover{color:var(--teal);}
   nav.links{display:none;}
   .nav-toggle{display:block;}
 }
-
+ 
 /* ---------- HERO ---------- */
 .hero{
   padding:76px 0 40px;
@@ -128,7 +128,7 @@ nav.links a:hover{color:var(--teal);}
   display:flex;gap:26px;margin-top:38px;font-family:var(--mono);font-size:13px;color:var(--muted);flex-wrap:wrap;
 }
 .hero-meta strong{display:block;font-family:var(--display);font-size:22px;color:var(--ink);font-weight:600;}
-
+ 
 /* stack signature visual */
 .stack-visual{
   position:relative;
@@ -166,7 +166,22 @@ nav.links a:hover{color:var(--teal);}
 @keyframes layerIn{to{opacity:1;transform:translateY(0);}}
 @keyframes spineIn{to{opacity:.5;}}
 @media(max-width:900px){.stack-visual{height:auto;margin-top:10px;}}
-
+ 
+/* ---------- 4 PILARES ---------- */
+.pillars{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.pillars-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:44px;}
+@media(max-width:900px){.pillars-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:520px){.pillars-grid{grid-template-columns:1fr;}}
+.pillar-card{background:#fff;padding:28px 24px;display:flex;flex-direction:column;gap:12px;}
+.pillar-card .pn{font-family:var(--mono);font-size:12px;color:var(--teal);letter-spacing:.08em;}
+.pillar-card h3{font-size:18px;font-weight:600;}
+.pillar-card p{font-size:14.5px;color:var(--muted);margin:0;flex:1;}
+.pillar-card .bar{height:3px;border-radius:3px;margin-top:4px;}
+.pillars-media{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;margin-top:44px;align-items:start;}
+@media(max-width:860px){.pillars-media{grid-template-columns:1fr;}}
+.pillars-media .video-frame{margin:0;}
+.pillars-media .figure-panel{margin:0;}
+ 
 /* ---------- QUOTE / PROBLEM ---------- */
 .problem{
   background:var(--ink);color:#fff;
@@ -190,11 +205,11 @@ nav.links a:hover{color:var(--teal);}
   font-family:var(--mono);font-size:13.5px;color:#C7D4DE;
   border-left:2px solid var(--teal);padding-left:12px;
 }
-
+ 
 /* ---------- SECTION HEADERS ---------- */
 .section-head{max-width:680px;margin-bottom:52px;}
 .section-head h2{font-size:clamp(26px,3.4vw,38px);font-weight:600;}
-
+ 
 /* ---------- MISSION/VISION IMAGE PANEL ---------- */
 .figure-panel{
   border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;
@@ -206,13 +221,13 @@ nav.links a:hover{color:var(--teal);}
   font-family:var(--mono);font-size:12.5px;color:var(--muted);
   display:flex;justify-content:space-between;
 }
-
+ 
 .mv-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:20px;}
 @media(max-width:860px){.mv-grid{grid-template-columns:1fr;}}
 .mv-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 26px;}
 .mv-card .eyebrow{margin-bottom:10px;}
 .mv-card p{color:var(--muted);margin:8px 0 0;font-size:15.5px;}
-
+ 
 /* ---------- LAYER EXPLORER (TABS) ---------- */
 .explorer{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;}
 .explorer-tabs{
@@ -238,7 +253,7 @@ nav.links a:hover{color:var(--teal);}
 .tab-panel ul{padding-left:18px;color:var(--muted);font-size:15px;margin-top:14px;}
 .tab-panel li{margin-bottom:6px;}
 .tab-panel img{border-radius:12px;border:1px solid var(--line);}
-
+ 
 /* ---------- FRAMEWORK FULL DIAGRAM ---------- */
 .framework-full{
   background:var(--navy);
@@ -253,7 +268,7 @@ nav.links a:hover{color:var(--teal);}
   background:#fff;
 }
 .diagram-frame img{width:100%;cursor:zoom-in;}
-
+ 
 /* ---------- CASE STUDY STATS ---------- */
 .stats-grid{
   display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
@@ -265,7 +280,7 @@ nav.links a:hover{color:var(--teal);}
 .stat-cell .label{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:6px;text-transform:uppercase;letter-spacing:.05em;}
 .case-copy{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
 @media(max-width:860px){.case-copy{grid-template-columns:1fr;}}
-
+ 
 /* ---------- COMPARISON TABLE ---------- */
 .table-wrap{overflow-x:auto;margin-top:40px;border:1px solid var(--line);border-radius:14px;}
 table.cmp{width:100%;border-collapse:collapse;background:#fff;font-size:14.5px;min-width:640px;}
@@ -277,7 +292,7 @@ table.cmp td.yes{color:var(--teal);font-weight:600;}
 table.cmp td.partial{color:#B08A2E;}
 table.cmp td.no{color:#C24444;}
 table.cmp tr.highlight td{background:#EFFBF6;}
-
+ 
 /* ---------- RESULTS ---------- */
 .results-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;margin-top:10px;}
 @media(max-width:860px){.results-grid{grid-template-columns:1fr;}}
@@ -288,7 +303,7 @@ table.cmp tr.highlight td{background:#EFFBF6;}
 }
 .result-list .idx{font-family:var(--mono);color:var(--teal);font-size:13px;padding-top:2px;}
 .result-list b{display:block;font-family:var(--display);font-size:15.5px;}
-
+ 
 /* ---------- VIDEO ---------- */
 .video-section{background:var(--paper);}
 .video-frame{
@@ -296,7 +311,7 @@ table.cmp tr.highlight td{background:#EFFBF6;}
   box-shadow:0 20px 50px -30px rgba(10,31,51,.3);
 }
 video{width:100%;display:block;}
-
+ 
 /* ---------- CONTRIBUTE ---------- */
 .contribute{background:#fff;border-top:1px solid var(--line);}
 .contribute-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
@@ -324,7 +339,7 @@ video{width:100%;display:block;}
 }
 .btn-submit:hover{background:#0c9483;}
 .form-note{font-size:12.5px;color:var(--muted);margin-top:10px;}
-
+ 
 .wall{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:22px;max-height:560px;overflow-y:auto;}
 .wall-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px;}
 .wall-head h3{font-size:17px;}
@@ -337,7 +352,7 @@ video{width:100%;display:block;}
 .wall-item p{margin:8px 0 0;font-size:14.5px;color:var(--ink);}
 .wall-item .scores{display:flex;gap:8px;margin-top:8px;}
 .wall-item .scores span{font-family:var(--mono);font-size:11px;color:var(--muted);background:#fff;border:1px solid var(--line);padding:2px 7px;border-radius:6px;}
-
+ 
 /* ---------- FOOTER ---------- */
 footer{background:var(--ink);color:#B9CADA;padding:64px 0 34px;}
 .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:44px;}
@@ -352,7 +367,7 @@ footer a:hover{color:var(--teal);}
   display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
   font-family:var(--mono);font-size:12px;color:#7C90A2;
 }
-
+ 
 /* lightbox */
 .lightbox{
   position:fixed;inset:0;background:rgba(10,20,30,.9);display:none;
@@ -360,27 +375,28 @@ footer a:hover{color:var(--teal);}
 }
 .lightbox.open{display:flex;}
 .lightbox img{max-width:100%;max-height:100%;border-radius:10px;}
-
+ 
 /* reduced motion */
 @media (prefers-reduced-motion: reduce){
   .stack-layer,.stack-spine{animation:none;opacity:1;transform:none;}
 }
-
+ 
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
 .reveal.in{opacity:1;transform:translateY(0);}
-
+ 
 .skiplink{position:absolute;left:-999px;top:0;background:#fff;padding:10px;z-index:200;}
 .skiplink:focus{left:10px;top:10px;}
 </style>
 </head>
 <body>
-
+ 
 <a class="skiplink" href="#main">Pular para o conteúdo</a>
-
+ 
 <header class="site-nav">
   <div class="nav-inner">
     <div class="brand"><img src="assets/icone.png" alt=""> Muni<b>EA</b>-Gov</div>
     <nav class="links">
+      <a href="#pilares">Pilares</a>
       <a href="#framework">Framework</a>
       <a href="#camadas">Camadas</a>
       <a href="#contagem">Estudo de caso</a>
@@ -390,9 +406,9 @@ footer a:hover{color:var(--teal);}
     <a class="nav-cta" href="#contribua">Deixar contribuição →</a>
   </div>
 </header>
-
+ 
 <main id="main">
-
+ 
 <!-- ================= HERO ================= -->
 <section class="hero blueprint">
   <div class="wrap hero-grid">
@@ -420,7 +436,58 @@ footer a:hover{color:var(--teal);}
     </div>
   </div>
 </section>
-
+ 
+<!-- ================= 4 PILARES ================= -->
+<section class="section-pad pillars" id="pilares">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">A base do framework</div>
+      <h2>Os 4 pilares que sustentam o MuniEA-Gov</h2>
+      <p class="lead">Antes das camadas técnicas, o framework se apoia em quatro pilares de gestão que, juntos, sustentam qualquer iniciativa de transformação digital municipal.</p>
+    </div>
+ 
+    <div class="pillars-grid reveal">
+      <div class="pillar-card">
+        <span class="bar" style="background:var(--blue)"></span>
+        <span class="pn">Pilar 01</span>
+        <h3>Arquitetura Corporativa</h3>
+        <p>Alinha estratégia, processos, dados, aplicações e tecnologia para garantir coerência, eficiência e entrega de valor ao cidadão.</p>
+      </div>
+      <div class="pillar-card">
+        <span class="bar" style="background:var(--teal)"></span>
+        <span class="pn">Pilar 02</span>
+        <h3>Governança Digital</h3>
+        <p>Direciona e monitora o uso estratégico, seguro e eficiente da tecnologia e da informação, do comitê estratégico à execução.</p>
+      </div>
+      <div class="pillar-card">
+        <span class="bar" style="background:var(--navy)"></span>
+        <span class="pn">Pilar 03</span>
+        <h3>Governança de Dados</h3>
+        <p>Garante que os dados sejam um ativo confiável, seguro e utilizado de forma estratégica para gerar valor público.</p>
+      </div>
+      <div class="pillar-card">
+        <span class="bar" style="background:var(--green)"></span>
+        <span class="pn">Pilar 04</span>
+        <h3>Gestão do Conhecimento</h3>
+        <p>Transforma o conhecimento tácito de servidores e processos em conhecimento explícito, compartilhado e reaproveitável.</p>
+      </div>
+    </div>
+ 
+    <div class="pillars-media">
+      <div class="figure-panel reveal">
+        <img src="assets/4pilares.png" alt="Detalhamento dos 4 pilares do MuniEA-Gov: Arquitetura Corporativa, Governança Digital, Governança de Dados e Gestão do Conhecimento, com objetivos e benefícios de cada um.">
+        <div class="figure-cap"><span>Objetivos e benefícios de cada pilar</span><span>MuniEA-Gov</span></div>
+      </div>
+      <div class="video-frame reveal">
+        <video controls preload="metadata" poster="assets/painel.png">
+          <source src="assets/video.mp4" type="video/mp4">
+          Seu navegador não suporta reprodução de vídeo.
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+ 
 <!-- ================= PROBLEM ================= -->
 <section class="problem">
   <div class="wrap problem-grid">
@@ -438,7 +505,7 @@ footer a:hover{color:var(--teal);}
     </div>
   </div>
 </section>
-
+ 
 <!-- ================= MISSÃO / VISÃO ================= -->
 <section class="section-pad">
   <div class="wrap">
@@ -465,7 +532,7 @@ footer a:hover{color:var(--teal);}
     </div>
   </div>
 </section>
-
+ 
 <!-- ================= CAMADAS / EXPLORER ================= -->
 <section class="section-pad" id="camadas">
   <div class="wrap">
@@ -573,7 +640,7 @@ footer a:hover{color:var(--teal);}
     </div>
   </div>
 </section>
-
+ 
 <!-- ================= FRAMEWORK COMPLETO ================= -->
 <section class="section-pad framework-full blueprint" id="framework">
   <div class="wrap">
@@ -587,23 +654,7 @@ footer a:hover{color:var(--teal);}
     </div>
   </div>
 </section>
-
-<!-- ================= VÍDEO ================= -->
-<section class="section-pad video-section">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">Assista</div>
-      <h2>O MuniEA-Gov explicado em vídeo</h2>
-    </div>
-    <div class="video-frame reveal">
-      <video controls preload="metadata" poster="assets/painel.jpg">
-        <source src="assets/video-oficial.mp4" type="video/mp4">
-        Seu navegador não suporta reprodução de vídeo.
-      </video>
-    </div>
-  </div>
-</section>
-
+ 
 <!-- ================= ESTUDO DE CASO CONTAGEM ================= -->
 <section class="section-pad" id="contagem">
   <div class="wrap">
@@ -625,7 +676,7 @@ footer a:hover{color:var(--teal);}
     <p class="form-note reveal" style="margin-top:18px;">Fontes: IBGE (Censo 2022, estimativas 2025) e Portal de Governança de TIC da Prefeitura de Contagem.</p>
   </div>
 </section>
-
+ 
 <!-- ================= COMPARAÇÃO ================= -->
 <section class="section-pad" id="comparacao" style="background:#fff;">
   <div class="wrap">
@@ -651,7 +702,7 @@ footer a:hover{color:var(--teal);}
     </div>
   </div>
 </section>
-
+ 
 <!-- ================= RESULTADOS ================= -->
 <section class="section-pad">
   <div class="wrap">
@@ -660,7 +711,7 @@ footer a:hover{color:var(--teal);}
       <h2>O que muda para o cidadão e para a gestão</h2>
     </div>
     <div class="results-grid">
-      <img class="reveal" src="assets/resultados.jpg" alt="Resultados esperados do framework MuniEA-Gov: serviços integrados, dados confiáveis, redução de custos, transparência, agilidade e cidadão no centro." style="border-radius:14px;border:1px solid var(--line);">
+      <img class="reveal" src="assets/resultados.png" alt="Resultados esperados do framework MuniEA-Gov: serviços integrados, dados confiáveis, redução de custos, transparência, agilidade e cidadão no centro." style="border-radius:14px;border:1px solid var(--line);">
       <ul class="result-list reveal">
         <li><span class="idx">01</span><div><b>Serviços integrados, sem retrabalho</b>Fluxos padronizados entre sistemas e secretarias.</div></li>
         <li><span class="idx">02</span><div><b>Dados confiáveis para decisões</b>Informações únicas, atualizadas e com governança.</div></li>
@@ -672,7 +723,7 @@ footer a:hover{color:var(--teal);}
     </div>
   </div>
 </section>
-
+ 
 <!-- ================= CONTRIBUA ================= -->
 <section class="section-pad contribute" id="contribua">
   <div class="wrap">
@@ -702,7 +753,7 @@ footer a:hover{color:var(--teal);}
           <label for="f-email">E-mail (opcional)</label>
           <input type="email" id="f-email" placeholder="voce@exemplo.com">
         </div>
-
+ 
         <div class="field">
           <label>Avalie o framework</label>
           <div class="likert-row" data-metric="clareza">
@@ -718,19 +769,19 @@ footer a:hover{color:var(--teal);}
             <div class="likert-scale"></div>
           </div>
         </div>
-
+ 
         <div class="field">
           <label for="f-msg">Sua contribuição</label>
           <textarea id="f-msg" placeholder="Comentários, sugestões, dúvidas ou experiências com sistemas municipais..."></textarea>
         </div>
-
+ 
         <div class="form-actions">
           <button type="submit" class="btn-submit">Publicar no mural</button>
           <a id="mail-fallback" class="btn btn-outline" href="#">Enviar por e-mail ao autor</a>
         </div>
         <p class="form-note">Este é um hotsite estático: as contribuições publicadas no mural ficam visíveis durante a sua sessão neste navegador. Para que o autor receba sua mensagem definitivamente, use "Enviar por e-mail" após preencher o formulário.</p>
       </form>
-
+ 
       <div class="wall">
         <div class="wall-head">
           <h3>Mural de contribuições</h3>
@@ -743,9 +794,9 @@ footer a:hover{color:var(--teal);}
     </div>
   </div>
 </section>
-
+ 
 </main>
-
+ 
 <footer>
   <div class="wrap footer-grid">
     <div>
@@ -779,19 +830,19 @@ footer a:hover{color:var(--teal);}
     <span>Hotsite acadêmico — uso educacional e institucional</span>
   </div>
 </footer>
-
+ 
 <div class="lightbox" id="lightbox"><img id="lightbox-img" src="" alt="Imagem ampliada"></div>
-
+ 
 <script>
 // ---------- mobile-safe nav (tabs work without JS errors on small screens) ----------
-
+ 
 // ---------- reveal on scroll ----------
 const revealEls = document.querySelectorAll('.reveal');
 const io = new IntersectionObserver((entries)=>{
   entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
 },{threshold:.12});
 revealEls.forEach(el=>io.observe(el));
-
+ 
 // ---------- layer explorer tabs ----------
 const tabBtns = document.querySelectorAll('.tab-btn');
 const tabPanels = document.querySelectorAll('.tab-panel');
@@ -803,7 +854,7 @@ tabBtns.forEach(btn=>{
     document.getElementById('tab-'+btn.dataset.tab).classList.add('active');
   });
 });
-
+ 
 // ---------- lightbox for full framework diagram ----------
 const fwImg = document.getElementById('fw-img');
 const lightbox = document.getElementById('lightbox');
@@ -813,7 +864,7 @@ fwImg.addEventListener('click', ()=>{
   lightbox.classList.add('open');
 });
 lightbox.addEventListener('click', ()=> lightbox.classList.remove('open'));
-
+ 
 // ---------- likert scales ----------
 const metrics = ['clareza','relevancia','aplicabilidade'];
 const scores = {clareza:0, relevancia:0, aplicabilidade:0};
@@ -832,16 +883,16 @@ document.querySelectorAll('.likert-row').forEach(row=>{
     scale.appendChild(b);
   }
 });
-
+ 
 // ---------- contribution wall (in-memory for this session) ----------
 const wallList = document.getElementById('wall-list');
 const wallAvg = document.getElementById('wall-avg');
 const form = document.getElementById('contrib-form');
 const mailFallback = document.getElementById('mail-fallback');
 let entries = [];
-
+ 
 function roleTag(role){ return role.toUpperCase(); }
-
+ 
 function renderWall(){
   if(entries.length === 0){
     wallList.innerHTML = '<div class="wall-empty">Seja a primeira pessoa a contribuir.</div>';
@@ -864,13 +915,13 @@ function renderWall(){
   const totalAvg = entries.reduce((s,e)=> s + (e.clareza+e.relevancia+e.aplicabilidade)/3, 0) / entries.length;
   wallAvg.textContent = `${entries.length} contribuição(ões) · média geral ${totalAvg.toFixed(1)}/5`;
 }
-
+ 
 function escapeHTML(str){
   const d = document.createElement('div');
   d.textContent = str;
   return d.innerHTML;
 }
-
+ 
 function buildMailLink(){
   const name = document.getElementById('f-name').value.trim() || '(não informado)';
   const role = document.getElementById('f-role').value;
@@ -886,14 +937,14 @@ function buildMailLink(){
 }
 form.addEventListener('input', buildMailLink);
 buildMailLink();
-
+ 
 form.addEventListener('submit', (ev)=>{
   ev.preventDefault();
   const name = document.getElementById('f-name').value.trim();
   if(!name){ document.getElementById('f-name').focus(); return; }
   const role = document.getElementById('f-role').value;
   const msg = escapeHTML(document.getElementById('f-msg').value.trim());
-
+ 
   entries.unshift({
     name: escapeHTML(name),
     role,
@@ -910,6 +961,6 @@ form.addEventListener('submit', (ev)=>{
   wallList.scrollTop = 0;
 });
 </script>
-
+ 
 </body>
 </html>
